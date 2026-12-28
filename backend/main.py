@@ -1,4 +1,4 @@
-Şimdi bu backend kodlarını oraya yapıştırabilirsin. Veritabanı bağlantısı, şampiyon modeli ve arama ucu hepsi hazır.```python
+
 import os
 from datetime import datetime
 from fastapi import FastAPI, Depends
